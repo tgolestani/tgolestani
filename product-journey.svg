@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
+  <title id="title">Taraneh Golestani — Digital Product Designer &amp; Product Manager</title>
+  <desc id="description">An animated product journey passes through four stations: Discover, Define, Design, Deliver. A moving signal follows the route while the content stays still.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#161C2A" />
+      <stop offset="1" stop-color="#101420" />
+    </linearGradient>
+    <linearGradient id="rail" gradientUnits="userSpaceOnUse" x1="104" y1="0" x2="1094" y2="0">
+      <stop stop-color="#BCEB82" />
+      <stop offset=".48" stop-color="#8FE0BA" />
+      <stop offset="1" stop-color="#BAA8FF" />
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8493B0" stroke-width=".65" opacity=".12" />
+    </pattern>
+    <radialGradient id="halo">
+      <stop stop-color="#C8F79A" stop-opacity=".85" />
+      <stop offset="1" stop-color="#C8F79A" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="1198" height="418" rx="23" /></clipPath>
+    <style>
+      .sans {font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif}
+      .mono {font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace}
+      @media (prefers-reduced-motion: reduce) { .motion { display:none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="420" rx="24" fill="#141B29" />
+    <g stroke="#8292B0" stroke-width="0.6" opacity="0.16" fill="none"><path d="M28 0V420 M56 0V420 M84 0V420 M112 0V420 M140 0V420 M168 0V420 M196 0V420 M224 0V420 M252 0V420 M280 0V420 M308 0V420 M336 0V420 M364 0V420 M392 0V420 M420 0V420 M448 0V420 M476 0V420 M504 0V420 M532 0V420 M560 0V420 M588 0V420 M616 0V420 M644 0V420 M672 0V420 M700 0V420 M728 0V420 M756 0V420 M784 0V420 M812 0V420 M840 0V420 M868 0V420 M896 0V420 M924 0V420 M952 0V420 M980 0V420 M1008 0V420 M1036 0V420 M1064 0V420 M1092 0V420 M1120 0V420 M1148 0V420 M1176 0V420 M0 28H1200 M0 56H1200 M0 84H1200 M0 112H1200 M0 140H1200 M0 168H1200 M0 196H1200 M0 224H1200 M0 252H1200 M0 280H1200 M0 308H1200 M0 336H1200 M0 364H1200 M0 392H1200" /></g><path d="M0 226H1200M0 397H1200" stroke="#73839F" stroke-opacity=".18" stroke-width="1" />
+    
+    <g class="mono" fill="#BCEB82" font-size="13" letter-spacing="2.25">
+      <text x="49" y="41" font-size="13" fill="#BCEB82" letter-spacing="2.25" font-family="Consolas, Liberation Mono, monospace">TG / PRODUCT JOURNEY</text>
+    </g>
+    <g class="mono" font-size="12" fill="#A6B3CB" text-anchor="end" letter-spacing="1.4">
+      <text x="1150" y="42" font-size="12" fill="#A6B3CB" letter-spacing="1.4" text-anchor="end" font-family="Consolas, Liberation Mono, monospace">PEOPLE · SYSTEMS · OUTCOMES</text>
+    </g>
+    <text class="sans" x="46" y="115" font-size="58" font-weight="700" letter-spacing="-2.1" fill="#F5F7F9" font-family="Arial, Helvetica, sans-serif">Taraneh Golestani</text>
+    <text class="sans" x="50" y="157" font-size="27" font-weight="560" fill="#C7D0DF" font-family="Arial, Helvetica, sans-serif">Digital Product Designer &amp; Product Manager</text>
+    <text class="sans" x="50" y="192" font-size="19" font-weight="400" fill="#A9B6CF" font-family="Arial, Helvetica, sans-serif">Making complex workflows clear, without losing what matters.</text>
+    
+    <g transform="translate(990 89)">
+      <rect width="160" height="108" rx="12" fill="#182234" stroke="#5A6882" stroke-opacity=".55" />
+      <path d="M20 23H35" stroke="#BCEB82" stroke-width="3.5" stroke-linecap="round" />
+      <circle cx="27.5" cy="23" r="4.2" fill="#BCEB82" />
+      <text class="mono" x="45" y="27" font-size="10.5" fill="#D6E0F1" font-family="Consolas, Liberation Mono, monospace">PRODUCT</text>
+      <path d="M20 48H35" stroke="#BAA8FF" stroke-width="3.5" stroke-linecap="round" />
+      <circle cx="27.5" cy="48" r="4.2" fill="#BAA8FF" />
+      <text class="mono" x="45" y="52" font-size="10.5" fill="#D6E0F1" font-family="Consolas, Liberation Mono, monospace">DESIGN</text>
+      <path d="M20 73H35" stroke="#7788A7" stroke-width="1.75" stroke-dasharray="3 4" stroke-linecap="round" />
+      <text class="mono" x="45" y="77" font-size="10.5" fill="#A6B3CB" font-family="Consolas, Liberation Mono, monospace">ITERATE</text>
+    </g>
+    
+    <path d="M105 276 H302 Q322 276 338 292 L357 311 Q372 326 393 326 H573 Q596 326 612 310 L648 274 Q664 258 687 258 H844 Q866 258 881 273 L913 305 Q930 322 953 322 H1095" fill="none" stroke="#0B111E" stroke-width="18" stroke-linecap="round" />
+    <path d="M105 276 H302 Q322 276 338 292 L357 311 Q372 326 393 326 H573 Q596 326 612 310 L648 274 Q664 258 687 258 H844 Q866 258 881 273 L913 305 Q930 322 953 322 H1095" fill="none" stroke="#9DE4B0" stroke-width="7.5" stroke-linecap="round" />
+    <path d="M743 258 H844 Q866 258 881 273 L913 305 Q930 322 953 322 H1095" fill="none" stroke="#BAA8FF" stroke-width="7.5" stroke-linecap="round" />
+    <path d="M1095 322 H1140 Q1153 322 1153 309 V264 Q1153 248 1137 248 H1010 M105 276 H49" fill="none" stroke="#7889A6" stroke-width="2" stroke-dasharray="5 7" stroke-linecap="round" />
+    <path d="M743 258 L759 243 Q774 228 795 228 H928" fill="none" stroke="#BAA8FF" stroke-opacity=".45" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round" />
+    <g class="mono" font-size="10" fill="#A1AEC6" letter-spacing="1">
+      <text x="881" y="243" text-anchor="end" font-size="10" fill="#A1AEC6" letter-spacing="1" font-family="Consolas, Liberation Mono, monospace">FEEDBACK LOOP</text>
+      <text x="1114" y="241" text-anchor="end" font-size="10" fill="#A1AEC6" letter-spacing="1" font-family="Consolas, Liberation Mono, monospace">CONTINUOUS LEARNING</text>
+    </g>
+    
+    <g fill="#111827" stroke-width="3.6">
+      <circle cx="105" cy="276" r="10" stroke="#BCEB82" />
+      <circle cx="440" cy="326" r="10" stroke="#A5E5A5" />
+      <circle cx="743" cy="258" r="10" stroke="#97D8C6" />
+      <circle cx="1095" cy="322" r="10" stroke="#BAA8FF" />
+    </g>
+    <g fill="#F5F7F9">
+      <g class="mono" font-size="11" letter-spacing="1.1" fill="#ABC0C8">
+        <text x="105" y="306" fill="#ABC0C8" font-size="11" letter-spacing="1.1" font-family="Consolas, Liberation Mono, monospace">01 / RESEARCH</text>
+        <text x="440" y="355" fill="#ABC0C8" font-size="11" letter-spacing="1.1" font-family="Consolas, Liberation Mono, monospace">02 / STRATEGY</text>
+        <text x="743" y="288" fill="#ABC0C8" font-size="11" letter-spacing="1.1" font-family="Consolas, Liberation Mono, monospace">03 / EXPERIENCE</text>
+        <text x="1095" y="351" text-anchor="end" fill="#ABC0C8" font-size="11" letter-spacing="1.1" font-family="Consolas, Liberation Mono, monospace">04 / OUTCOMES</text>
+      </g>
+      <g class="sans" font-weight="650" font-size="23">
+        <text x="105" y="333" fill="#F5F7F9" font-size="23" font-weight="650" font-family="Arial, Helvetica, sans-serif">Discover</text>
+        <text x="440" y="383" fill="#F5F7F9" font-size="23" font-weight="650" font-family="Arial, Helvetica, sans-serif">Define</text>
+        <text x="743" y="315" fill="#F5F7F9" font-size="23" font-weight="650" font-family="Arial, Helvetica, sans-serif">Design</text>
+        <text x="1095" y="380" text-anchor="end" fill="#F5F7F9" font-size="23" font-weight="650" font-family="Arial, Helvetica, sans-serif">Deliver</text>
+      </g>
+    </g>
+    <g class="motion" opacity="0">
+      <circle r="20" fill="url(#halo)" />
+      <circle r="7.2" fill="#F1FFE1" stroke="#BCEB82" stroke-width="2" />
+      <animateMotion dur="8s" repeatCount="indefinite" calcMode="linear" path="M105 276 H302 Q322 276 338 292 L357 311 Q372 326 393 326 H573 Q596 326 612 310 L648 274 Q664 258 687 258 H844 Q866 258 881 273 L913 305 Q930 322 953 322 H1095" />
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.045;.955;1" dur="8s" repeatCount="indefinite" />
+    </g>
+    <g class="mono" font-size="10" fill="#8B9AB3" letter-spacing="1.3">
+      <text x="49" y="412" font-size="10" fill="#8B9AB3" letter-spacing="1.3" font-family="Consolas, Liberation Mono, monospace">RESEARCH → DECISIONS → SYSTEMS → DELIVERY</text>
+      <text x="1150" y="412" text-anchor="end" font-size="10" fill="#8B9AB3" letter-spacing="1.3" font-family="Consolas, Liberation Mono, monospace">DESIGN IS A PROCESS, NOT A SCREEN.</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#46536D" stroke-width="1.5" />
+</svg>
